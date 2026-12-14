@@ -1,3 +1,12 @@
 unique test are kind of authomated test, others integrated test, smoke test, stress test(use to check load or capability of your software
 
 pytest package with unittesting option)
+
+each file is called module and bunch of file is called package
+
+add the path of your dir root in conftest.py
+
+python should have the dir path in pythonpath enviroment var
+
+less tests/conftest.py
+
